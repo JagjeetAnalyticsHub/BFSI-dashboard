@@ -124,6 +124,7 @@ To explore fraudulent transactions and compare fraud patterns across transaction
 ## 5. Screenshots / Demos
 
 Show what the 1st Churn dashboard looks like. - https://github.com/JagjeetAnalyticsHub/BFSI-dashboard/blob/main/Snapshot%20of%20dashboard.png
+https://github.com/JagjeetAnalyticsHub/BFSI-dashboard/blob/main/Snapshot%20of%20Credit_Risk%20Dashboard.png
 ---
 
 **Note:** All datasets are sourced from Kaggle and are used for portfolio and learning purposes. They are not verified real-world banking records.
